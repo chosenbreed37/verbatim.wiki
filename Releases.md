@@ -4,5 +4,3 @@
 
 Features
 - basic key keyword search
-
-## Verbatim 0.1.1

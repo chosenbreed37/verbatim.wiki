@@ -1,5 +1,5 @@
 ## Verbatim 0.1.0
-**Release date:** 19 NOV 2023
+**Date:** 19 NOV 2023
 **Version:** 0.1.0
 
 Features
